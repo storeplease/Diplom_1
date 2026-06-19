@@ -1,14 +1,8 @@
-import pytest
-from praktikum.database import Database
 from praktikum.bun import Bun
 from praktikum.ingredient import Ingredient
 
 
 class TestDatabase:
-
-    @pytest.fixture
-    def database(self):
-        return Database()
 
     def test_available_buns_returns_three_buns(self, database):
         buns = database.available_buns()

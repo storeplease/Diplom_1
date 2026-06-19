@@ -1,21 +1,7 @@
 import pytest
 from unittest.mock import MagicMock, patch
-from praktikum.burger import Burger
-
 
 class TestBurger:
-
-    @pytest.fixture
-    def burger(self):
-        return Burger()
-
-    @pytest.fixture
-    def mock_bun(self):
-        return MagicMock()
-
-    @pytest.fixture
-    def mock_ingredient(self):
-        return MagicMock()
 
     def test_set_buns(self, burger, mock_bun):
         burger.set_buns(mock_bun)
